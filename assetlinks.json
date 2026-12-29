@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.letvibes.app",
+        "sha256_cert_fingerprints": ["89:A6:41:B6:88:76:0F:22:E6:50:B3:87:87:B2:50:5C:AB:3D:6A:94:F1:F0:78:CF:D9:D5:35:40:B3:99:BB:9B"]
+      }
+    }]
